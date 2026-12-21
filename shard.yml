@@ -1,0 +1,10 @@
+name: ara3606
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Topographic Maps Scale & Distance Calculator — converts map measurements for topo sheets: real distance and area from the scale you type in (ARA 3606, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3606:
+    main: src/main.cr
